@@ -1,5 +1,10 @@
-# Fai1th
+<p align="center">
+  <img src="./assets/fai1th-logo.svg?v=3" alt="Fai1th" width="640" />
+</p>
 
-**Stack** · Rust · HTML
-
-[Website](https://fai1th.com) · [Guns.lol](https://guns.lol/fai1th)
+<p align="center">
+  <img src="./assets/icons/rust.svg" alt="Rust" title="Rust" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/html.svg" alt="HTML" title="HTML" width="36" height="36" />
+  <br />
+  <sub>Rust &middot; HTML</sub>
+</p>
