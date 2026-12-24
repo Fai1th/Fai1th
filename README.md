@@ -8,3 +8,8 @@
   <br />
   <sub>Rust &middot; HTML</sub>
 </p>
+
+<p align="center">
+  <a href="https://fai1th.com">Website</a> &middot;
+  <a href="https://guns.lol/fai1th">Guns.lol</a>
+</p>
